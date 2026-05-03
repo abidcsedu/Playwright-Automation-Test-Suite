@@ -1,0 +1,46 @@
+{
+  "login": [
+    {
+      "username": "testuser",
+      "password": "testpassword",
+      "expected": true,
+      "description": "Valid user login"
+    },
+    {
+      "username": "invaliduser_xyz",
+      "password": "wrongpassword",
+      "expected": false,
+      "description": "Invalid credentials login"
+    },
+    {
+      "username": "",
+      "password": "",
+      "expected": false,
+      "description": "Empty credentials login"
+    }
+  ],
+  "signup": {
+    "newUser": {
+      "username": "newautomationuser_ts",
+      "password": "testpassword123",
+      "description": "New user that should be created successfully"
+    },
+    "duplicateUser": {
+      "username": "testuser",
+      "password": "testpassword",
+      "description": "Existing user — should trigger duplicate error"
+    }
+  },
+  "product": {
+    "name": "Samsung galaxy s6",
+    "description": "Product to add to cart"
+  },
+  "order": {
+    "name": "John Doe",
+    "country": "Bangladesh",
+    "city": "Dhaka",
+    "card": "1234567890123456",
+    "month": "12",
+    "year": "2026"
+  }
+}

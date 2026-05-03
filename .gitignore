@@ -1,0 +1,42 @@
+# Node.js dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Playwright output and test artifacts
+test-results/
+playwright-report/
+test-history.json
+*.zip
+*.tar.gz
+
+# TypeScript compiled output
+dist/
+build/
+
+# VSCode and other IDE settings
+.vscode/
+.idea/
+
+# Environment files — never commit real credentials!
+env/.env
+# Keep .env.example committed
+
+# Authentication state (contains session tokens)
+fixtures/auth/userAuthState.json
+
+# Coverage reports
+coverage/
+*.lcov
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Optional: Playwright binaries cache
+.playwright/

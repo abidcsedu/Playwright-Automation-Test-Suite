@@ -1,0 +1,33 @@
+{
+  "name": "playwright-automation-test-suite-framework",
+  "version": "1.0.0",
+  "description": "Playwright TypeScript UI E2E automation framework for DemoBlaze",
+  "main": "index.js",
+  "keywords": [
+    "playwright",
+    "typescript",
+    "automation",
+    "testing",
+    "e2e",
+    "ui-testing"
+  ],
+  "author": "",
+  "license": "ISC",
+  "scripts": {
+    "test:all": "playwright test",
+    "test:ui": "playwright test --project=chromium",
+    "test:headed": "playwright test --project=chromium --headed",
+    "test:debug": "playwright test --debug",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:regression": "playwright test --grep @regression",
+    "test:report": "playwright show-report playwright-report",
+    "tsc:check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@faker-js/faker": "^10.4.0",
+    "@playwright/test": "^1.50.0",
+    "@types/node": "^22.0.0",
+    "dotenv": "^16.4.5",
+    "typescript": "^5.5.0"
+  }
+}
