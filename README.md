@@ -1,5 +1,7 @@
 # 🎭 Playwright UI E2E Automation Framework
 
+[![CI](https://github.com/abidcsedu/Playwright-Automation-Test-Suite/actions/workflows/ci.yml/badge.svg)](https://github.com/abidcsedu/Playwright-Automation-Test-Suite/actions/workflows/ci.yml)
+
 A production-ready UI end-to-end automation framework built with **Playwright** and **TypeScript** for the DemoBlaze web app.
 
 ---
